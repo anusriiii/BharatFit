@@ -1,0 +1,5 @@
+{
+  "name": "BharatFit: Student AI Planner",
+  "description": "Personalized fitness and diet plans for Indian students, optimized for budget and local food availability.",
+  "requestFramePermissions": ["microphone"]
+}
